@@ -16,13 +16,29 @@
   <a href="https://hammadfidasial.github.io/"><img alt="Created by Hammad Hussain" src="https://img.shields.io/badge/by-Hammad_Hussain-101c2c"></a>
 </p>
 
-# Business Brand Kit
+# Business Brand Kit — Open-Source Branding Toolkit
 
-**Turn a business brief and one approved logo into an organized brand-kit workflow.**
+**Create your own business brand kit: brand guidelines, logo workflows, color palettes, social media assets and editable business templates.**
 
 A reusable Python scaffold, six copy-ready AI prompts, production checklists and editable business/certificate templates. Built from the practical **Brevta Systems** identity workflow by **Hammad Hussain**.
 
 [Quick start](#quick-start) · [What you get](#what-you-get) · [Complete checklist](docs/DELIVERABLES.md) · [Master prompt](prompts/03_COMPLETE_MASTER.md) · [Brevta reference](examples/brevta/CASE_STUDY.md)
+
+## Build a brand kit for your business
+
+Use this free, open-source branding toolkit to organize a startup identity, a small-business brand kit or an agency client handoff. Bring your own approved logo and business facts; use the prompts for creative direction and the offline Python CLI for repeatable asset scaffolding.
+
+| Your goal | Start here |
+|---|---|
+| Make a brand kit without coding | [Complete brand kit prompt](prompts/03_COMPLETE_MASTER.md) and [step-by-step workflow](docs/WORKFLOW.md) |
+| Create a logo and wordmark brief | [Brand discovery](prompts/01_DISCOVERY.md) → [logo directions](prompts/02_LOGO_DIRECTIONS.md) |
+| Generate assets from an existing logo | [Starter configuration](examples/starter/brand.json) → [CLI quick start](#quick-start) |
+| Plan Facebook, Instagram, LinkedIn and website branding | [Social asset and favicon checklist](docs/DELIVERABLES.md) |
+| Design letterheads and business certificates | [Documents and certificates prompt](prompts/05_DOCUMENTS_CERTIFICATES.md) |
+| Prepare Canva layouts | [Copy-ready Canva design brief](prompts/04_CANVA_BRIEF.md) |
+| Check colors and print handoff | [Print and color guide](docs/PRINT_AND_COLOR.md) → [final audit](prompts/06_AUDIT_HANDOFF.md) |
+
+Download the [source ZIP](https://github.com/hammadfidasial/business-brand-kit/archive/refs/heads/main.zip) or clone this repository. Designers and business owners can start with the Markdown prompts; developers can automate the scaffold with Python.
 
 ## What you get
 
@@ -128,6 +144,36 @@ python -m brandkit validate examples/starter/brand.json
 ```
 
 Tests cover valid scaffolds, invalid configuration, SVG active content, markup escaping, preservation of existing work, ZIP paths and archive integrity. They do not establish visual quality or trademark clearance.
+
+## Business brand kit FAQ
+
+### What should a business brand kit include?
+
+An approved master logo, wordmark and lockups; color and typography rules; monochrome and reversed variants; social profile and cover assets; website icons; stationery; and source/export instructions. Choose commercial and hiring templates that fit your business. The [complete deliverables checklist](docs/DELIVERABLES.md) separates the workflow from generated outputs.
+
+### Can I use this toolkit for my own business or client projects?
+
+Yes. The code, documentation and generic templates use the [MIT license](LICENSE), including commercial use under its terms. Replace the example company details with your own. Brevta Systems logos and brand identity remain reference material with separate brand rights; they are not a logo template for another business.
+
+### Is this a free AI logo generator?
+
+It is a free branding workflow with reusable AI prompts and a local asset scaffold. It does not include an AI image service or automatically design an original finished logo. Your chosen design tools may have their own pricing and licenses.
+
+### Do I need Python or Canva?
+
+The prompts and checklists work without Python. Python 3.10+ is needed for the CLI. Canva is optional: the repository includes a design brief rather than a bundled integration.
+
+### Can I create Word, PDF, PNG and favicon assets?
+
+The core generates SVG/HTML layouts, palette files and a web manifest. Optional tools support Word, PNG and PDF exports. ICO assembly and final print production require finishing steps; see [supported outputs](#supported-output-honestly).
+
+### How can I help other businesses find and use this?
+
+Share the [repository link](https://github.com/hammadfidasial/business-brand-kit) with someone who needs a business branding workflow, [report a documentation gap](https://github.com/hammadfidasial/business-brand-kit/issues), or [contribute a reusable improvement](CONTRIBUTING.md). Keep examples generic and omit private client information.
+
+## Explore related topics
+
+[Brand kit](https://github.com/topics/brand-kit) · [Brand identity](https://github.com/topics/brand-identity) · [Brand guidelines](https://github.com/topics/brand-guidelines) · [Business templates](https://github.com/topics/business-templates) · [AI prompts](https://github.com/topics/ai-prompts)
 
 ## License and attribution
 
