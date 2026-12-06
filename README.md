@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Business Brand Kit — from one approved logo to a complete business identity" width="100%">
+  <a href="examples/brevta/CASE_STUDY.md"><img alt="Brevta Systems reference" src="https://img.shields.io/badge/BREVTA-SYSTEMS-4255FF?style=for-the-badge&amp;labelColor=101C2C"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/Open_Source-MIT-D5F56A?style=for-the-badge&amp;labelColor=101C2C"></a>
+  <a href="https://github.com/hammadfidasial/business-brand-kit/actions/workflows/check.yml"><img alt="Validate toolkit build status" src="https://github.com/hammadfidasial/business-brand-kit/actions/workflows/check.yml/badge.svg"></a>
+</p>
+
+<p align="center">
+  <img src="assets/cover-brevta.jpg" alt="Business Brand Kit by Brevta Systems — stationery, color palette, app icon and certificate cover" width="100%">
 </p>
 <p align="center">
   <a href="LICENSE"><img alt="MIT licensed" src="https://img.shields.io/badge/license-MIT-4255ff"></a>
