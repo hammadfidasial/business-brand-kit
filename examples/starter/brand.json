@@ -1,0 +1,24 @@
+{
+  "name": "Your Business",
+  "slug": "your-business",
+  "tagline": "A clear promise your business can keep.",
+  "founder": "[Founder full name]",
+  "industry": "[Industry]",
+  "audience": "[Audience]",
+  "logo": null,
+  "logo_usage": "Use an owned or properly licensed logo. The fallback initials are placeholders, not an original logo design.",
+  "colors": {
+    "ink": "#101C2C",
+    "primary": "#4255FF",
+    "paper": "#F5F4EF",
+    "accent": "#D5F56A"
+  },
+  "font": "Arial, sans-serif",
+  "contacts": {
+    "email": "[Verified business email]",
+    "phone": "[Verified phone]",
+    "location": "[Business location]",
+    "website": "[Verified website]"
+  },
+  "certificate_notice": "Company-issued record; not a government certificate or externally accredited qualification."
+}

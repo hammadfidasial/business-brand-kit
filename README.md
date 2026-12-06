@@ -1,0 +1,129 @@
+<p align="center">
+  <img src="assets/hero.svg" alt="Business Brand Kit — from one approved logo to a complete business identity" width="100%">
+</p>
+<p align="center">
+  <a href="LICENSE"><img alt="MIT licensed" src="https://img.shields.io/badge/license-MIT-4255ff"></a>
+  <img alt="Python 3.10 and above" src="https://img.shields.io/badge/Python-3.10%2B-101c2c">
+  <img alt="No required paid API" src="https://img.shields.io/badge/paid_API-not_required-d5f56a?labelColor=101c2c">
+  <a href="https://hammadfidasial.github.io/"><img alt="Created by Hammad Hussain" src="https://img.shields.io/badge/by-Hammad_Hussain-101c2c"></a>
+</p>
+
+# Business Brand Kit
+
+**Turn a business brief and one approved logo into an organized brand-kit workflow.**
+
+A reusable Python scaffold, six copy-ready AI prompts, production checklists and editable business/certificate templates. Built from the practical **Brevta Systems** identity workflow by **Hammad Hussain**.
+
+[Quick start](#quick-start) · [What you get](#what-you-get) · [Complete checklist](docs/DELIVERABLES.md) · [Master prompt](prompts/03_COMPLETE_MASTER.md) · [Brevta reference](examples/brevta/CASE_STUDY.md)
+
+## What you get
+
+| Layer | Included |
+|---|---|
+| **Discovery** | Structured brief, factual fields, audience and positioning prompts |
+| **Logo workflow** | Direction selection, one-master rule, lockups, monochrome/reversed planning |
+| **Local scaffold** | SVG logo layouts, digital canvases, icon sizes, JSON/CSS palette and web manifest |
+| **Business templates** | Letterheads, offer, appointment, internship, experience, verification, relieving, invoice, quotation, receipt, proposal and meeting notes |
+| **Certificates** | Founder/owner declarations, appreciation, yearly awards, service recognition, employment confirmation, completion and welcome |
+| **Production** | Print/scale notes, font/license checklist, every-format handoff checklist and ZIP packer |
+| **Reusable prompts** | Brief → directions → full kit → Canva layouts → documents → final audit |
+
+**The scope is explicit.** The CLI creates a working scaffold. Original logo design, final creative layouts, stamp/billboard production, ICO assembly and human visual approval remain documented finishing steps. It does not turn a placeholder monogram into a trademark-cleared identity.
+
+## Quick start
+
+Requires Python 3.10+. The core has **no third-party Python dependencies, no network calls and no paid API requirement**.
+
+```bash
+git clone https://github.com/hammadfidasial/business-brand-kit.git
+cd business-brand-kit
+cp examples/starter/brand.json brand.json
+# Edit brand.json with your actual business details.
+python -m brandkit validate brand.json
+python -m brandkit build brand.json --output build/my-brand
+python -m brandkit pack build/my-brand --output dist/my-brand.zip
+```
+
+Do not reuse the Brevta Systems name or identity for an unrelated business. Start from `examples/starter/brand.json`.
+
+### Add your own master logo
+
+Set `"logo": "logo.svg"` or `"logo": "logo.png"` in your config. Paths are relative to that config file. Supply a clean local source; active/external SVG content is rejected.
+
+Without a logo, the generator uses a **clearly disclosed initials placeholder**. Imported artwork keeps its original colors; variant names adjust wordmark/background colors rather than recoloring your source logo. Supply approved recolored masters during finishing.
+
+### Optional PNG, PDF and Word exports
+
+Install **Inkscape** locally for graphic PNG/PDF exports. For Word documents, install the optional Python dependency:
+
+```bash
+python -m pip install -e '.[documents]'
+python -m brandkit build brand.json --output build/my-brand-exported --docx --render
+```
+
+Then install **LibreOffice** and **Poppler** locally for Word → PDF → PNG conversion:
+
+```bash
+python -m brandkit render-documents build/my-brand-exported
+```
+
+Every rendered page must be visually checked. HTML templates are also editable and printable in a browser. The CLI reports missing renderers instead of pretending an export succeeded.
+
+### Supported output, honestly
+
+| Output | Core | Optional tools | Human finishing |
+|---|---|---|---|
+| SVG graphic layouts / HTML documents | Yes | — | Final layout and copy review |
+| Palette JSON/CSS / manifest / asset CSV / ZIP | Yes | — | Deployment paths and icon review |
+| Graphic PNG/PDF | — | Inkscape | Transparency, scale and contrast |
+| Word templates | — | python-docx | Terms, recipients and pagination |
+| Document PDF/PNG | — | LibreOffice + Poppler | Every-page visual inspection |
+| ICO, EPS, font files, stamps, billboard production | Checklist / workflow | Your design tools | Licensing and vendor specification |
+
+## One workflow, one master
+
+1. **Collect facts.** Exact spelling, founder/owner name, audience, services, contacts, existing assets and requested formats.
+2. **Choose a direction.** Explore options, select one logo, save its original geometry.
+3. **Build the family.** Lockups, colors, black/white, icons, social and website assets.
+4. **Build the business layer.** Stationery, stamps, hiring/commercial templates and certificates.
+5. **Export and inspect.** Word, PDF and PNG must match. Check small icons, print scale, placeholders and blank signatures.
+6. **Package the handoff.** Asset index, source/license notes, production instructions and a validated ZIP.
+
+The full workflow is in [docs/WORKFLOW.md](docs/WORKFLOW.md). Copy [the complete master prompt](prompts/03_COMPLETE_MASTER.md) into your preferred assistant, or use [the Canva brief](prompts/04_CANVA_BRIEF.md) for editable layout exploration. No Canva integration or subscription is bundled.
+
+## Reference palette: Brevta Systems
+
+| Ink | Cobalt | Porcelain | Chartreuse |
+|---|---|---|---|
+| `#101C2C` | `#4255FF` | `#F5F4EF` | `#D5F56A` |
+
+Brevta Systems provided the real workflow reference: a selected B mark expanded into a complete identity, stationery, social assets and company-issued certificates. [Read the case study](examples/brevta/CASE_STUDY.md). Its private kit, employee details and declarations are intentionally not public source files.
+
+## Repository map
+
+```text
+brandkit/                 Offline CLI and generic template content
+examples/starter/         Your starting configuration
+examples/brevta/          Public reference configuration and case study
+prompts/                  Six reusable prompts in workflow order
+docs/                     Complete checklist, workflow, print and license notes
+assets/                   README artwork
+tests/                    Validation, safe-output and archive tests
+.github/workflows/        Python checks and starter build
+```
+
+## Test it
+
+```bash
+python -m unittest discover -s tests -v
+python -m brandkit validate examples/starter/brand.json
+```
+
+Tests cover valid scaffolds, invalid configuration, SVG active content, markup escaping, preservation of existing work, ZIP paths and archive integrity. They do not establish visual quality or trademark clearance.
+
+## License and attribution
+
+Code, documentation and generic templates are **MIT licensed**. See [LICENSE](LICENSE) and [brand-rights notes](docs/LICENSING.md). Font/stock licenses and trademark rights remain separate. Company-issued declarations and training templates are not government certificates or externally accredited qualifications.
+
+Created and maintained by **Hammad Hussain**, founder of **Brevta Systems**.  
+[Portfolio](https://hammadfidasial.github.io/) · [GitHub](https://github.com/hammadfidasial)

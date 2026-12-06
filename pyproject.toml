@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "business-brand-kit"
+version = "1.0.0"
+description = "A reusable workflow and local generator for complete business brand kits"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hammad Hussain"}]
+dependencies = []
+
+[project.optional-dependencies]
+documents = ["python-docx>=1.1,<2"]
+
+[project.scripts]
+brandkit = "brandkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["brandkit*"]
